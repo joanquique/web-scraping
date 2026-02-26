@@ -1,0 +1,182 @@
+[
+  {
+    "title": "A Light in the Attic",
+    "price": "Â£51.77",
+    "availability": "In stock (22 available)",
+    "rating": "Three",
+    "upc": "a897fe39b1053632",
+    "category": "Poetry",
+    "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html"
+  },
+  {
+    "title": "Tipping the Velvet",
+    "price": "Â£53.74",
+    "availability": "In stock (20 available)",
+    "rating": "One",
+    "upc": "90fa61229261140a",
+    "category": "Historical Fiction",
+    "url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html"
+  },
+  {
+    "title": "Soumission",
+    "price": "Â£50.10",
+    "availability": "In stock (20 available)",
+    "rating": "One",
+    "upc": "6957f44c3847a760",
+    "category": "Fiction",
+    "url": "https://books.toscrape.com/catalogue/soumission_998/index.html"
+  },
+  {
+    "title": "Sharp Objects",
+    "price": "Â£47.82",
+    "availability": "In stock (20 available)",
+    "rating": "Four",
+    "upc": "e00eb4fd7b871a48",
+    "category": "Mystery",
+    "url": "https://books.toscrape.com/catalogue/sharp-objects_997/index.html"
+  },
+  {
+    "title": "Sapiens: A Brief History of Humankind",
+    "price": "Â£54.23",
+    "availability": "In stock (20 available)",
+    "rating": "Five",
+    "upc": "4165285e1663650f",
+    "category": "History",
+    "url": "https://books.toscrape.com/catalogue/sapiens-a-brief-history-of-humankind_996/index.html"
+  },
+  {
+    "title": "The Requiem Red",
+    "price": "Â£22.65",
+    "availability": "In stock (19 available)",
+    "rating": "One",
+    "upc": "f77dbf2323deb740",
+    "category": "Young Adult",
+    "url": "https://books.toscrape.com/catalogue/the-requiem-red_995/index.html"
+  },
+  {
+    "title": "The Dirty Little Secrets of Getting Your Dream Job",
+    "price": "Â£33.34",
+    "availability": "In stock (19 available)",
+    "rating": "Four",
+    "upc": "2597b5a345f45e1b",
+    "category": "Business",
+    "url": "https://books.toscrape.com/catalogue/the-dirty-little-secrets-of-getting-your-dream-job_994/index.html"
+  },
+  {
+    "title": "The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",
+    "price": "Â£17.93",
+    "availability": "In stock (19 available)",
+    "rating": "Three",
+    "upc": "e72a5dfc7e9267b2",
+    "category": "Default",
+    "url": "https://books.toscrape.com/catalogue/the-coming-woman-a-novel-based-on-the-life-of-the-infamous-feminist-victoria-woodhull_993/index.html"
+  },
+  {
+    "title": "The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics",
+    "price": "Â£22.60",
+    "availability": "In stock (19 available)",
+    "rating": "Four",
+    "upc": "e10e1e165dc8be4a",
+    "category": "Default",
+    "url": "https://books.toscrape.com/catalogue/the-boys-in-the-boat-nine-americans-and-their-epic-quest-for-gold-at-the-1936-berlin-olympics_992/index.html"
+  },
+  {
+    "title": "The Black Maria",
+    "price": "Â£52.15",
+    "availability": "In stock (19 available)",
+    "rating": "One",
+    "upc": "1dfe412b8ac00530",
+    "category": "Poetry",
+    "url": "https://books.toscrape.com/catalogue/the-black-maria_991/index.html"
+  },
+  {
+    "title": "Starving Hearts (Triangular Trade Trilogy, #1)",
+    "price": "Â£13.99",
+    "availability": "In stock (19 available)",
+    "rating": "Two",
+    "upc": "0312262ecafa5a40",
+    "category": "Default",
+    "url": "https://books.toscrape.com/catalogue/starving-hearts-triangular-trade-trilogy-1_990/index.html"
+  },
+  {
+    "title": "Shakespeare's Sonnets",
+    "price": "Â£20.66",
+    "availability": "In stock (19 available)",
+    "rating": "Four",
+    "upc": "30a7f60cd76ca58c",
+    "category": "Poetry",
+    "url": "https://books.toscrape.com/catalogue/shakespeares-sonnets_989/index.html"
+  },
+  {
+    "title": "Set Me Free",
+    "price": "Â£17.46",
+    "availability": "In stock (19 available)",
+    "rating": "Five",
+    "upc": "ce6396b0f23f6ecc",
+    "category": "Young Adult",
+    "url": "https://books.toscrape.com/catalogue/set-me-free_988/index.html"
+  },
+  {
+    "title": "Scott Pilgrim's Precious Little Life (Scott Pilgrim #1)",
+    "price": "Â£52.29",
+    "availability": "In stock (19 available)",
+    "rating": "Five",
+    "upc": "3b1c02bac2a429e6",
+    "category": "Sequential Art",
+    "url": "https://books.toscrape.com/catalogue/scott-pilgrims-precious-little-life-scott-pilgrim-1_987/index.html"
+  },
+  {
+    "title": "Rip it Up and Start Again",
+    "price": "Â£35.02",
+    "availability": "In stock (19 available)",
+    "rating": "Five",
+    "upc": "a34ba96d4081e6a4",
+    "category": "Music",
+    "url": "https://books.toscrape.com/catalogue/rip-it-up-and-start-again_986/index.html"
+  },
+  {
+    "title": "Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",
+    "price": "Â£57.25",
+    "availability": "In stock (19 available)",
+    "rating": "Three",
+    "upc": "deda3e61b9514b83",
+    "category": "Music",
+    "url": "https://books.toscrape.com/catalogue/our-band-could-be-your-life-scenes-from-the-american-indie-underground-1981-1991_985/index.html"
+  },
+  {
+    "title": "Olio",
+    "price": "Â£23.88",
+    "availability": "In stock (19 available)",
+    "rating": "One",
+    "upc": "feb7cc7701ecf901",
+    "category": "Poetry",
+    "url": "https://books.toscrape.com/catalogue/olio_984/index.html"
+  },
+  {
+    "title": "Mesaerion: The Best Science Fiction Stories 1800-1849",
+    "price": "Â£37.59",
+    "availability": "In stock (19 available)",
+    "rating": "One",
+    "upc": "e30f54cea9b38190",
+    "category": "Science Fiction",
+    "url": "https://books.toscrape.com/catalogue/mesaerion-the-best-science-fiction-stories-1800-1849_983/index.html"
+  },
+  {
+    "title": "Libertarianism for Beginners",
+    "price": "Â£51.33",
+    "availability": "In stock (19 available)",
+    "rating": "Two",
+    "upc": "a18a4f574854aced",
+    "category": "Politics",
+    "url": "https://books.toscrape.com/catalogue/libertarianism-for-beginners_982/index.html"
+  },
+  {
+    "title": "It's Only the Himalayas",
+    "price": "Â£45.17",
+    "availability": "In stock (19 available)",
+    "rating": "Two",
+    "upc": "a22124811bfa8350",
+    "category": "Travel",
+    "url": "https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html"
+  }
+]
